@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dong Geun Ham, Ph.D. student in Chemical and Biomolecular Engineering at UCLA.">
+  <meta name="theme-color" content="#f4f6f7">
+  <title>Dong Geun Ham</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f6f7;
+      --ink: #1a1f27;
+      --soft: #56606d;
+      --line: #d3d9de;
+      --accent: #8a2447;
+      --fill: #e6eaed;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --bg: #14181d;
+        --ink: #e8ebee;
+        --soft: #a2acb7;
+        --line: #313942;
+        --accent: #f08fae;
+        --fill: #222930;
+      }
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #14181d;
+      --ink: #e8ebee;
+      --soft: #a2acb7;
+      --line: #313942;
+      --accent: #f08fae;
+      --fill: #222930;
+    }
+    * { box-sizing: border-box; }
+    body {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 16px 48px;
+      background: var(--bg);
+      color: var(--ink);
+      font: 400 16px/1.65 "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif;
+      overflow-wrap: break-word;
+    }
+    h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+    ul { list-style: none; }
+    a { color: var(--accent); text-underline-offset: 4px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    h2 { margin-bottom: 20px; font-size: 22px; line-height: 1.3; font-weight: 700; letter-spacing: -.01em; }
+    section { padding: 36px 0; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+    header { padding-bottom: 36px; }
+    .portrait {
+      display: grid;
+      width: 160px;
+      height: 160px;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--fill);
+      color: var(--soft);
+      font-size: 42px;
+      font-weight: 600;
+      letter-spacing: -.06em;
+    }
+    .name { margin-top: 24px; font-size: 36px; line-height: 1.1; font-weight: 700; letter-spacing: -.03em; }
+    .role { margin-top: 12px; }
+    .affiliation { margin-top: 2px; color: var(--soft); }
+    nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 24px; }
+    nav a { padding: 6px 0; }
+    .areas li { padding: 16px 0; border-top: 1px solid var(--line); }
+    .areas li:first-child { padding-top: 0; border-top: 0; }
+    .areas li:last-child { padding-bottom: 0; }
+    .areas h3 { margin-bottom: 6px; font-size: 18px; line-height: 1.5; }
+    .bio > p { max-width: 38em; }
+    .path { margin-top: 24px; }
+    .path div { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-top: 1px solid var(--line); }
+    .path dt { color: var(--soft); }
+    .path strong { font-weight: 600; }
+    @media (min-width: 640px) {
+      .areas li { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 24px; }
+      .areas h3 { margin: 0; }
+    }
+    @media (min-width: 880px) {
+      body { display: grid; grid-template-columns: 272px minmax(0, 1fr); column-gap: 72px; padding: 64px 32px; }
+      header { grid-column: 1; grid-row: 1 / span 4; position: sticky; top: 64px; align-self: start; }
+      section { grid-column: 2; }
+      section:first-of-type { padding-top: 0; border-top: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="portrait" role="img" aria-label="Initials DH">DH</div>
+    <h1 class="name">Dong Geun Ham</h1>
+    <p class="role">Ph.D. Student</p>
+    <p class="affiliation">Molecular Modeling Laboratory<br>Department of Chemical and Biomolecular Engineering, UCLA</p>
+    <nav aria-label="Page sections">
+      <a href="#research">Research</a>
+      <a href="#bio">Biography</a>
+      <a href="#papers">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="research">
+    <h2>Research Interests</h2>
+    <ul class="areas">
+      <li><h3>Metal–Organic Frameworks (MOFs)</h3><p>Porous crystalline materials built from metal nodes connected by organic linkers.</p></li>
+      <li><h3>Transition Metal Complexes (TMCs)</h3><p>Molecules in which ligands bound to a transition metal center shape its structure and reactivity.</p></li>
+    </ul>
+  </section>
+
+  <section id="bio" class="bio">
+    <h2>Biography</h2>
+    <p>I am a Ph.D. student in the Molecular Modeling Laboratory at UCLA. I studied chemical engineering at Inha University and UC San Diego, and I am interested in using computational and data-driven approaches to understand chemistry.</p>
+    <dl class="path">
+      <div><dt>Sep 2026<br>– Present</dt><dd><strong>University of California, Los Angeles</strong><br>Ph.D. Student, Department of Chemical and Biomolecular Engineering</dd></div>
+      <div><dt>Sep 2024<br>– Jun 2026</dt><dd><strong>University of California, San Diego</strong><br>M.S. in Chemical Engineering, Department of Chemical and Nano Engineering</dd></div>
+      <div><dt>Mar 2017<br>– Jun 2024</dt><dd><strong>Inha University</strong><br>B.S. in Chemical Engineering, Department of Chemical Engineering</dd></div>
+    </dl>
+  </section>
+
+  <section id="papers">
+    <h2>Publications</h2>
+    <p>Publications will be listed here as they appear. See <a href="https://scholar.google.com/citations?user=ib9QJ2sAAAAJ&amp;hl=en">Google Scholar</a> for the latest list.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:ham970827@ucla.edu">ham970827@ucla.edu</a></p>
+  </section>
+</body>
+</html>
